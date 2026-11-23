@@ -3,7 +3,7 @@ using Microsoft.Xrm.Sdk.Query;
 using Custos.XrmHelpers;
 using Custos.XrmHelpers.Infrastructure.Dataverse;
 
-namespace Custos.NewUserSyncEvent.Queries
+namespace Custos.XrmHelpers.Infrastructure.Dataverse.Queries
 {
     public class CheckUserRoleQueryService
     {

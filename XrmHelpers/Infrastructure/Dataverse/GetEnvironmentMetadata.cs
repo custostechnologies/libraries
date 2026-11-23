@@ -2,7 +2,7 @@ using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
 using Custos.XrmHelpers.Constants;
 
-namespace Custos.Infrastructure.Dataverse
+namespace Custos.XrmHelpers.Infrastructure.Dataverse
 {
     public class GetEnvironmentMetadata {
         public static Guid Id(IPluginExecutionContext context)

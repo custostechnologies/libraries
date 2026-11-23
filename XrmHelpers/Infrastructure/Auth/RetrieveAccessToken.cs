@@ -5,7 +5,7 @@ using Microsoft.Xrm.Sdk;
 using Microsoft.Identity.Client;
 using Custos.XrmHelpers.Infrastructure.Http;
 
-namespace Custos.Infrastructure.Auth
+namespace Custos.XrmHelpers.Infrastructure.Auth
 {
     public class RetrieveAccessToken
     {

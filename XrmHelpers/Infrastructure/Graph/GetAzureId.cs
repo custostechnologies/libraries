@@ -3,7 +3,7 @@ using System.Net.Http;
 using System.Text.Json;
 using Custos.XrmHelpers.Infrastructure.Http;
 
-namespace Custos.Infrastructure.Graph
+namespace Custos.XrmHelpers.Infrastructure.Graph
 {
     public class GetAzureId
     {

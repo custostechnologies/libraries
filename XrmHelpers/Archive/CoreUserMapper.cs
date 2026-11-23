@@ -4,7 +4,7 @@ using Custos.XrmHelpers.Constants;
 using Enums = Custos.XrmHelpers.Domain.Enums;
 using System.Text.Json;
 
-namespace Custos.Infrastructure.Dataverse.Mappers
+namespace Custos.XrmHelpers.Infrastructure.Dataverse.Mappers
 {
     
 }

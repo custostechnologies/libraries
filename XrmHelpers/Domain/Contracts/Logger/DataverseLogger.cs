@@ -1,6 +1,7 @@
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.PluginTelemetry;
 using Custos.XrmHelpers.Infrastructure.Telemetry;
+
 public sealed class DataverseLogger : IDataverseLogger
 {
     private readonly ITelemetryRepository _telemetryRepository;
