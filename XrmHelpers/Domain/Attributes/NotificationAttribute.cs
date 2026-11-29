@@ -1,8 +1,8 @@
 using System;
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Enums;
 
-namespace Custos.XrmHelpers.Domain.Attributes
+namespace spgsWebTools.XrmHelpers.Domain.Attributes
 {
     [AttributeUsage(AttributeTargets.Property, AllowMultiple = true)]
     public class NotificationAttribute : Attribute

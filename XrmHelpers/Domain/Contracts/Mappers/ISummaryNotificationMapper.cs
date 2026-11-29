@@ -1,6 +1,6 @@
-using Custos.XrmHelpers.Infrastructure.Services;
+using spgsWebTools.XrmHelpers.Infrastructure.Services;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public interface ISummaryNotificationMapper
     {

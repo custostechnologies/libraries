@@ -1,10 +1,10 @@
 using System;
-using Custos.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Constants;
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Domain.Attributes;
-using Custos.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
 
-namespace Custos.XrmHelpers.Domain.Dtos
+namespace spgsWebTools.XrmHelpers.Domain.Dtos
 {
     public class PayClaimItemDto : IQueryDto
     {

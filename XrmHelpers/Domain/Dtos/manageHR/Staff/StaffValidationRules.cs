@@ -1,7 +1,7 @@
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Constants;
 
-namespace Custos.XrmHelpers.Domain.Dtos
+namespace spgsWebTools.XrmHelpers.Domain.Dtos
 {
     // Rule 1: Ensure Given1 is not empty
     public class Given1NotEmptyStaffRule : ValidationRule<StaffMemberDto>

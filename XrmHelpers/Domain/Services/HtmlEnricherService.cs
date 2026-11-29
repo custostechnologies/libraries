@@ -1,14 +1,14 @@
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers.Domain.Attributes;
-using Custos.XrmHelpers.Shared.Hashing;
-using Custos.XrmHelpers;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Shared.Hashing;
+using spgsWebTools.XrmHelpers;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
 using System;
 using System.Linq;
 using System.Reflection;
-using Custos.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
 
-namespace Custos.XrmHelpers.Domain.Services
+namespace spgsWebTools.XrmHelpers.Domain.Services
 {
     public class HtmlEnricherService<TDto> : IHtmlEnricherService<TDto>
     {

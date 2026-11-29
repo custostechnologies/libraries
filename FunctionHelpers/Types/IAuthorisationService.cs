@@ -1,6 +1,6 @@
-using Custos.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
 
-namespace Custos.FunctionHelpers.Types
+namespace spgsWebTools.FunctionHelpers.Types
 {
     public interface IAuthorisationService
     {

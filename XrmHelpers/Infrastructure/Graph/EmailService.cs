@@ -4,9 +4,9 @@ using System.Net.Http.Headers;
 using System.Text;
 using System.Text.Json;
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
 
-namespace Custos.XrmHelpers.Infrastructure.Graph
+namespace spgsWebTools.XrmHelpers.Infrastructure.Graph
 {
     public class EmailService
     {

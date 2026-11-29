@@ -1,7 +1,7 @@
 using Microsoft.Xrm.Sdk;
 using Microsoft.Crm.Sdk.Messages;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Services
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Services
 {
     public class FileDownloaderService
     {

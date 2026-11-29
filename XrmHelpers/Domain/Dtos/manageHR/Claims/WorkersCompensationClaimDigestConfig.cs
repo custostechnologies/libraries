@@ -1,6 +1,6 @@
-using Custos.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public sealed class WorkersCompensationClaimDigestConfiguration : IDigestConfiguration<WorkersCompensationClaimDto>
     {

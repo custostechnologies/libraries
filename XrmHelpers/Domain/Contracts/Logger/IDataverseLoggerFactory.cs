@@ -1,4 +1,4 @@
-namespace Custos.XrmHelpers
+namespace spgsWebTools.XrmHelpers
 {
     public interface IDataverseLoggerFactory
     {

@@ -1,8 +1,8 @@
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public interface INotifiableDto : IDto
     {

@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public interface IValidationRule<in T>
     {

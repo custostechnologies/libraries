@@ -1,8 +1,8 @@
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
-using Custos.XrmHelpers;
+using spgsWebTools.XrmHelpers;
 
-namespace Custos.FunctionHelpers.Logging
+namespace spgsWebTools.FunctionHelpers.Logging
 {
     public class FunctionLoggerFactory : IDataverseLoggerFactory
     {

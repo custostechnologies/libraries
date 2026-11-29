@@ -1,6 +1,6 @@
 using System;
 
-namespace Custos.FunctionHelpers.Types
+namespace spgsWebTools.FunctionHelpers.Types
 {
     interface ISharePointFileMetadata
     {

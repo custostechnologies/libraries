@@ -1,8 +1,8 @@
 using System.Text.Json;
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Dtos;
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Mappers
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Mappers
 {
     public class SynStudentMapper
     {

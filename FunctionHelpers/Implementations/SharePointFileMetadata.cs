@@ -1,8 +1,8 @@
 
 using System;
-using Custos.FunctionHelpers.Types;
+using spgsWebTools.FunctionHelpers.Types;
 
-namespace Custos.FunctionHelpers.Implementations
+namespace spgsWebTools.FunctionHelpers.Implementations
 {
     public class SharePointFileMetadata : ISharePointFileMetadata
     {

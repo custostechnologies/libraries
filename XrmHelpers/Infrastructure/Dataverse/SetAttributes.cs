@@ -2,7 +2,7 @@ using System;
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse
 {
     public class SetAttributes
     {

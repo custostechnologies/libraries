@@ -4,12 +4,12 @@ using System.Text.Json;
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
 
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Domain.Schemas;
-using Custos.XrmHelpers.Shared.Utilities;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Domain.Schemas;
+using spgsWebTools.XrmHelpers.Shared.Utilities;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Queries
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries
 {
     public class ProcessStageMetadata
     {

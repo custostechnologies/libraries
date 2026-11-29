@@ -1,7 +1,7 @@
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
 
-namespace Custos.XrmHelpers.Shared.Hashing
+namespace spgsWebTools.XrmHelpers.Shared.Hashing
 {
     public class JobSnapshotHashService
     {

@@ -1,11 +1,11 @@
 using Microsoft.Xrm.Sdk;
 
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Models;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Queries;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Models;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Services
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Services
 {
     public class NotificationService<TDto> : INotificationService<TDto>
     {

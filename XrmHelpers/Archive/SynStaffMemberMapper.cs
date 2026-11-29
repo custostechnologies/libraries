@@ -1,7 +1,7 @@
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Contracts;
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Mappers
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Mappers
 {
     public class SynStaffMemberMapper
     {

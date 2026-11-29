@@ -1,7 +1,7 @@
 using Microsoft.Xrm.Sdk.Query;
-using Custos.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Constants;
 
-namespace Custos.XrmHelpers.Domain.Schemas
+namespace spgsWebTools.XrmHelpers.Domain.Schemas
 {
     /// <summary>
     /// 

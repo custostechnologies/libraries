@@ -1,4 +1,4 @@
-namespace Custos.XrmHelpers.Domain.Attributes
+namespace spgsWebTools.XrmHelpers.Domain.Attributes
 {
     [AttributeUsage(AttributeTargets.Field, AllowMultiple = false)]
     public sealed class EnumColourAttribute : Attribute

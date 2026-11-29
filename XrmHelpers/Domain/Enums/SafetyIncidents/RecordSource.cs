@@ -1,6 +1,6 @@
 using System.ComponentModel;
 
-namespace Custos.XrmHelpers.Domain.Enums
+namespace spgsWebTools.XrmHelpers.Domain.Enums
 {
     public enum RecordSource
     {

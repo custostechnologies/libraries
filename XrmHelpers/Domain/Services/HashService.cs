@@ -1,8 +1,8 @@
-using Custos.XrmHelpers.Domain.Attributes;
-using Custos.XrmHelpers.Shared.Hashing;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Shared.Hashing;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
 
-namespace Custos.XrmHelpers.Domain.Services
+namespace spgsWebTools.XrmHelpers.Domain.Services
 {
     public class HashService<TDto> : IHashService<TDto>
     {

@@ -1,7 +1,7 @@
 using System.Reflection;
-using Custos.FunctionHelpers.Implementations;
+using spgsWebTools.FunctionHelpers.Implementations;
 
-namespace Custos.FunctionHelpers.Services
+namespace spgsWebTools.FunctionHelpers.Services
 {
     public class VersionService
     {

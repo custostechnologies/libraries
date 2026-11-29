@@ -1,12 +1,12 @@
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Dtos;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Services;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Services;
 using Microsoft.Xrm.Sdk;
 using System.Reflection;
-using Custos.XrmHelpers.Domain.Attributes;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class NotificationRequestRepository : INotificationRequestRepository
     {

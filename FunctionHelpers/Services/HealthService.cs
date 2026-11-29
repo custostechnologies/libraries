@@ -1,16 +1,16 @@
 using Microsoft.Azure.Functions.Worker.Http;
-using Custos.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
 using Microsoft.Extensions.Logging;
-using Custos.FunctionHelpers.Utilities;
-using Custos.FunctionHelpers.Logging;
-using Custos.FunctionHelpers.Types;
+using spgsWebTools.FunctionHelpers.Utilities;
+using spgsWebTools.FunctionHelpers.Logging;
+using spgsWebTools.FunctionHelpers.Types;
 using Microsoft.Extensions.Configuration;
 using Azure;
 using Azure.Core;
 using Azure.Security.KeyVault.Secrets;
 using System.Reflection;
 
-namespace Custos.FunctionHelpers.Services
+namespace spgsWebTools.FunctionHelpers.Services
 {
     public class HealthService
     {

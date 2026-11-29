@@ -2,7 +2,7 @@ using System.Text.Json;
 
 using Microsoft.Xrm.Sdk;
 
-namespace Custos.XrmHelpers.Shared.Utilities
+namespace spgsWebTools.XrmHelpers.Shared.Utilities
 {
     public static class ValueConverter
     {

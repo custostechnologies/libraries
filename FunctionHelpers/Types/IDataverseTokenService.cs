@@ -1,7 +1,7 @@
-using Custos.FunctionHelpers.Types;
+using spgsWebTools.FunctionHelpers.Types;
 using Azure.Core;
-using Custos.XrmHelpers.Domain.Contracts;
-namespace Custos.FunctionHelpers.Types
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+namespace spgsWebTools.FunctionHelpers.Types
 {
     public interface IDataverseTokenService
     {

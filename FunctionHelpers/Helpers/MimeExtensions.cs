@@ -1,4 +1,4 @@
-namespace Custos.FunctionHelpers.Helpers
+namespace spgsWebTools.FunctionHelpers.Helpers
 {
     public static class MimeExtensions
     {

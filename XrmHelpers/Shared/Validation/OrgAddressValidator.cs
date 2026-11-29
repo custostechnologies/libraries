@@ -1,4 +1,4 @@
-namespace Custos.XrmHelpers.Shared.Validation
+namespace spgsWebTools.XrmHelpers.Shared.Validation
 {
     public static class OrgAddressValidator
     {

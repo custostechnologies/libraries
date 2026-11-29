@@ -2,8 +2,8 @@
 using Microsoft.Xrm.Sdk;
 using Moq;
 using Xunit;
-using Custos.XrmHelpers.Domain.Dtos;
-using Custos.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Constants;
 
 public class DataverseMockTests
 {

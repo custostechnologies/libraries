@@ -1,8 +1,8 @@
-using Custos.XrmHelpers.Domain.Attributes;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
 using System.Reflection;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class InjectionTagResolverEngine : IInjectionTagResolverEngine
     {

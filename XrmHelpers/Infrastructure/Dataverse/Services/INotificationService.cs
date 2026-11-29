@@ -1,9 +1,9 @@
 using Microsoft.Xrm.Sdk;
 
-using Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Models;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Models;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Services
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Services
 {
     public interface INotificationService<TDto>
     {

@@ -1,8 +1,8 @@
 using System.Net;
 using System.Text;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Services;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Services;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class DigestDto<TDto>
     {

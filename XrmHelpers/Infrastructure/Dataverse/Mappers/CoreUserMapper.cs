@@ -1,10 +1,10 @@
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers.Constants;
-using Enums = Custos.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Constants;
+using Enums = spgsWebTools.XrmHelpers.Domain.Enums;
 using System.Text.Json;
 
-namespace Custos.Infrastructure.Dataverse.Mappers
+namespace spgsWebTools.Infrastructure.Dataverse.Mappers
 {
     
 }

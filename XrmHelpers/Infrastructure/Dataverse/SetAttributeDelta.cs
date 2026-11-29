@@ -1,7 +1,7 @@
 using System;
 using Microsoft.Xrm.Sdk;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse
 {
     public class SetAttributeDelta
     {

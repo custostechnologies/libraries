@@ -1,8 +1,8 @@
 using System.Text;
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
 
-namespace Custos.XrmHelpers.Infrastructure.Telemetry
+namespace spgsWebTools.XrmHelpers.Infrastructure.Telemetry
 {
     public class TelemetryRepository : ITelemetryRepository, IDisposable
     {

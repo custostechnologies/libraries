@@ -1,12 +1,12 @@
 using System.Text;
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Dtos;
-using Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Queries;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Services;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Services;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public record EmailTemplate(Type DtoType, OperationType Operation, string TemplateKey);
     public class TemplateResolver : ITemplateResolver

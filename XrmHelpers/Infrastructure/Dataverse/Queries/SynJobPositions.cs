@@ -1,7 +1,7 @@
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Queries
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries
 {
     /// <summary>
     /// 

@@ -3,11 +3,11 @@ using System.Xml.Serialization;
 
 using Microsoft.Xrm.Sdk;
 
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class EmploymentApplicationDto
     : NotifiableDto<EmploymentApplicationDto>, IQueryDto

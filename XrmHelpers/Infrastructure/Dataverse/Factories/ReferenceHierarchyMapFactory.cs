@@ -1,9 +1,9 @@
 /*
 using System;
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Queries;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Factories
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories
 {
     public class ReferenceHierarchyMapFactory
     {

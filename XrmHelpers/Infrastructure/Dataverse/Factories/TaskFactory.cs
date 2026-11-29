@@ -1,12 +1,12 @@
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Messages;
 
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Enums;
 
 using System.Text.Json;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Factories
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories
 {
     public class TaskFactory
     {

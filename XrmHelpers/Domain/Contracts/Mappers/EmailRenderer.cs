@@ -1,6 +1,6 @@
 using System.Text;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class EmailRenderer : IEmailRenderer
     {

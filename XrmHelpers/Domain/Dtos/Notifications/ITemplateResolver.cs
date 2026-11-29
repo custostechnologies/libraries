@@ -1,7 +1,7 @@
-using Custos.XrmHelpers.Domain.Dtos;
-using Custos.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Domain.Enums;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class NotificationTemplate
     {

@@ -1,10 +1,10 @@
 using System.Text.Json;
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Queries;
-using Enums = Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Domain.Contracts;
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Factories
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries;
+using Enums = spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories
 {
     public class SynStaffSnaphotFactory
     {

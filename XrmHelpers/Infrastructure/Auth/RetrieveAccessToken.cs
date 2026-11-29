@@ -3,9 +3,9 @@ using System.Net.Http;
 using System.Text.Json;
 using Microsoft.Xrm.Sdk;
 using Microsoft.Identity.Client;
-using Custos.XrmHelpers.Infrastructure.Http;
+using spgsWebTools.XrmHelpers.Infrastructure.Http;
 
-namespace Custos.Infrastructure.Auth
+namespace spgsWebTools.Infrastructure.Auth
 {
     public class RetrieveAccessToken
     {

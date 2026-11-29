@@ -1,7 +1,7 @@
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Constants;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Dtos
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Dtos
 {
     public class CoreStudent
     {

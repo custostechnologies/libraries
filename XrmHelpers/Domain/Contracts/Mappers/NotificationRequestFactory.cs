@@ -1,10 +1,10 @@
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Dtos;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Queries;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries;
 
 using Microsoft.Xrm.Sdk;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class NotificationRequestFactory : INotificationRequestFactory
     {

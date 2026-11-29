@@ -2,16 +2,16 @@ using System;
 using System.Diagnostics.Contracts;
 using Microsoft.Xrm.Sdk.Query;
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Domain.Attributes;
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
 using Microsoft.Extensions.Options;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.Design;
 using System.IdentityModel.Tokens;
 
-namespace Custos.XrmHelpers.Domain.Dtos
+namespace spgsWebTools.XrmHelpers.Domain.Dtos
 {
     /// <summary>
     /// 

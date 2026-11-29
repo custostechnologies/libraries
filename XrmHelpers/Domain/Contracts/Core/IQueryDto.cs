@@ -1,7 +1,7 @@
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Domain.Enums;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public interface IQueryDto
     {

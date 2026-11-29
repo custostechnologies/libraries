@@ -1,6 +1,6 @@
-using Custos.XrmHelpers.Infrastructure.Dataverse.Queries;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Services
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Services
 {
     public class StyleProvider : IStyleProvider
     {

@@ -4,12 +4,12 @@ using Microsoft.Extensions.Logging;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.IdentityModel.Protocols;
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;
-using Custos.FunctionHelpers.Types;
-using Custos.FunctionHelpers.Services;
-using Custos.XrmHelpers.Domain.Contracts;
+using spgsWebTools.FunctionHelpers.Types;
+using spgsWebTools.FunctionHelpers.Services;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
 using System.Security.Claims;
 
-namespace Custos.FunctionHelpers.Services
+namespace spgsWebTools.FunctionHelpers.Services
 {
     public class AuthorisationService : IAuthorisationService
     {

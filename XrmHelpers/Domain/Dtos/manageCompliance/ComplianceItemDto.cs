@@ -1,10 +1,10 @@
 using Microsoft.Xrm.Sdk;
 
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Attributes;
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Shared.Utilities;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Shared.Utilities;
 
 public class ComplianceItemDto : TaskBaseDto, INotifiableDto
 {

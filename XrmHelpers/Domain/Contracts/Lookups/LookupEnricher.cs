@@ -3,11 +3,11 @@ using System.Reflection;
 using System.Text.RegularExpressions;
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
-using Custos.XrmHelpers;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
-using Custos.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class LookupEnricher<TDto> : ILookupEnricher<TDto> where TDto : IDto
     {

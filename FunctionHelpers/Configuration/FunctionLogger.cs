@@ -1,6 +1,6 @@
 using Microsoft.Extensions.Logging;
 
-namespace Custos.FunctionHelpers.Logging
+namespace spgsWebTools.FunctionHelpers.Logging
 {
     public class FunctionLogger : IDataverseLogger
     {

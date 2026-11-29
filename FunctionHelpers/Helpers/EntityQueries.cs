@@ -2,7 +2,7 @@ using Microsoft.Xrm.Sdk;
 using Microsoft.PowerPlatform.Dataverse.Client;
 using Microsoft.Xrm.Sdk.Query;
 
-namespace Custos.FunctionHelpers.Utilities
+namespace spgsWebTools.FunctionHelpers.Utilities
 {
     public static class EntityQueries
     {

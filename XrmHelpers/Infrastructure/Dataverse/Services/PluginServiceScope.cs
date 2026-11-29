@@ -1,6 +1,6 @@
 using Microsoft.Extensions.DependencyInjection;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Services
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Services
 {
     public sealed class PluginServiceScope : IDisposable
     {

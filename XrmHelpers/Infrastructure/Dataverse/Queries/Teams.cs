@@ -3,9 +3,9 @@ using System.Text.Json;
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
 using Microsoft.Xrm.Sdk.Messages;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Models;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Models;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Queries
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries
 {
     public class Teams
     {

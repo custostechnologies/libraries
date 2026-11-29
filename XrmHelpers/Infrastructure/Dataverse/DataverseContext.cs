@@ -1,9 +1,9 @@
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.PluginTelemetry;
 
-using Custos.XrmHelpers.Infrastructure.Dataverse.Services;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Services;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse
 {
     public class DataverseContext : IDataverseContext
     {

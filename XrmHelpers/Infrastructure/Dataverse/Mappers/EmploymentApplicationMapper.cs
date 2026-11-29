@@ -1,7 +1,7 @@
 using System.Reflection;
-using Custos.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Mappers
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Mappers
 {
     public static class EmploymentApplicationMapper
     {

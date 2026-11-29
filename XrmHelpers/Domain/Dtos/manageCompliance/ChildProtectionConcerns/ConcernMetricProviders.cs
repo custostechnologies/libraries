@@ -1,8 +1,8 @@
-using Custos.XrmHelpers.Domain.Dtos;
-using Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Shared.Utilities;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Shared.Utilities;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public sealed class ConcernStudentTypeMetricProvider<TDto> : IDigestMetricProvider<TDto> where TDto: ChildProtectionConcernDto
     {

@@ -1,12 +1,12 @@
 using System.Text.Json;
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Queries;
-using Custos.XrmHelpers.Domain.Enums;
-using Resolvers = Custos.XrmHelpers.Domain.Resolvers;
-using Custos.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using Resolvers = spgsWebTools.XrmHelpers.Domain.Resolvers;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Factories
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories
 {
     public class SynStudentSnapshotFactory
     {

@@ -1,6 +1,6 @@
 using System.Security.Claims;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class AuthValidationResult : IAuthValidationResult
     {

@@ -1,9 +1,9 @@
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Factories
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories
 {
     public class SyncEventFactory
     {

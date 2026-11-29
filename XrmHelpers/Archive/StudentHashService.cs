@@ -1,7 +1,7 @@
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
 
-namespace Custos.XrmHelpers.Shared.Hashing
+namespace spgsWebTools.XrmHelpers.Shared.Hashing
 {
     /// <summary>
     /// 

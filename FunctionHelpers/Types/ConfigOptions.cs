@@ -1,4 +1,4 @@
-namespace Custos.FunctionHelpers.Types
+namespace spgsWebTools.FunctionHelpers.Types
 {
     public class ConfigOptions
     {

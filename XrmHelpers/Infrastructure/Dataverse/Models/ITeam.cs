@@ -1,4 +1,4 @@
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Models
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Models
 {
     public interface ITeam
     {

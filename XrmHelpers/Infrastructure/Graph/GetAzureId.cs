@@ -1,9 +1,9 @@
 using Microsoft.Xrm.Sdk;
 using System.Net.Http;
 using System.Text.Json;
-using Custos.XrmHelpers.Infrastructure.Http;
+using spgsWebTools.XrmHelpers.Infrastructure.Http;
 
-namespace Custos.Infrastructure.Graph
+namespace spgsWebTools.Infrastructure.Graph
 {
     public class GetAzureId
     {

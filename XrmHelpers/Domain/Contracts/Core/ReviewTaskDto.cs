@@ -1,10 +1,10 @@
 using Microsoft.Xrm.Sdk;
 
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Attributes;
-using Custos.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Domain.Enums;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class ReviewTaskDto : IDto
     {

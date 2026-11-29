@@ -1,4 +1,4 @@
-namespace Custos.XrmHelpers.Constants
+namespace spgsWebTools.XrmHelpers.Constants
 {
     public class EntityLogicalNames
     {

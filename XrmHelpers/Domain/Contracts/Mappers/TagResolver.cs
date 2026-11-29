@@ -1,11 +1,11 @@
 using System.Net;
 using System.Text;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Queries;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Services;
-using Custos.XrmHelpers.Infrastructure.Services;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Services;
+using spgsWebTools.XrmHelpers.Infrastructure.Services;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class TagResolver : ITagResolver
     {

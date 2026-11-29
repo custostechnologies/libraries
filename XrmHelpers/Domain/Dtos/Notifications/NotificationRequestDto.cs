@@ -1,10 +1,10 @@
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Domain.Attributes;
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
 
-namespace Custos.XrmHelpers.Domain.Dtos
+namespace spgsWebTools.XrmHelpers.Domain.Dtos
 {
     /// <summary>
     ///

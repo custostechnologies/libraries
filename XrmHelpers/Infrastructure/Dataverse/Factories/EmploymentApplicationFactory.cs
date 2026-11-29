@@ -1,11 +1,11 @@
 using System.Reflection;
-using Custos.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Domain.Enums;
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Queries;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Factories
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories
 {
     public class EmploymentApplicationFactory
     {

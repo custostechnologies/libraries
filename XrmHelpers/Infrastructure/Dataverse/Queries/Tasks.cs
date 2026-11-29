@@ -1,10 +1,10 @@
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
 
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Enums;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Queries
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries
 {
     public class Tasks
     {

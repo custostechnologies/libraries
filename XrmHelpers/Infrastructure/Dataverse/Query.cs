@@ -1,10 +1,10 @@
 using System.Diagnostics;
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
-using Custos.XrmHelpers;
-using Custos.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse
 {
     public class Query<TKey> : IQuery<TKey>
     {

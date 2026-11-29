@@ -1,11 +1,11 @@
 using Microsoft.PowerPlatform.Dataverse.Client;
 using Microsoft.Extensions.Logging;
-using Custos.FunctionHelpers.Types;
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.FunctionHelpers.Configuration;
+using spgsWebTools.FunctionHelpers.Types;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.FunctionHelpers.Configuration;
 using Microsoft.Xrm.Sdk.Query;
 
-namespace Custos.FunctionHelpers.Services
+namespace spgsWebTools.FunctionHelpers.Services
 {
     public class DataverseService : IDataverseService
     {

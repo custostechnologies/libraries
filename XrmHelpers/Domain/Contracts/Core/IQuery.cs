@@ -1,8 +1,8 @@
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
-using Custos.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse
 {
     public interface IQuery<TKey>
     {

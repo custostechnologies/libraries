@@ -1,7 +1,7 @@
 using System.Runtime.CompilerServices;
 using Microsoft.Extensions.Logging;
 
-namespace Custos.FunctionHelpers.Logging
+namespace spgsWebTools.FunctionHelpers.Logging
 {
     public interface IFxCustomLogger : ILogger
     {

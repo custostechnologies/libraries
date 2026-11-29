@@ -1,8 +1,8 @@
 using System.ComponentModel;
 
-using Custos.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
 
-namespace Custos.XrmHelpers.Domain.Enums
+namespace spgsWebTools.XrmHelpers.Domain.Enums
 {
     public enum IncidentCategory
     {

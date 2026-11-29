@@ -1,8 +1,8 @@
 using System.Reflection;
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
 
-namespace Custos.XrmHelpers.Shared.Utilities
+namespace spgsWebTools.XrmHelpers.Shared.Utilities
 {
     public static class ValueFormatter
     {

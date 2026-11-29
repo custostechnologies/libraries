@@ -1,10 +1,10 @@
 
 using Microsoft.Xrm.Sdk;
 
-using Custos.XrmHelpers.Infrastructure.Dataverse.Queries;
-using Custos.XrmHelpers.Shared.Validation;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries;
+using spgsWebTools.XrmHelpers.Shared.Validation;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse
 {
     public class CoreStaffRetriever
     {

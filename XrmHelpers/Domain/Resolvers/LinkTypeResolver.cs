@@ -1,7 +1,7 @@
-using Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Shared.Utilities;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Shared.Utilities;
 
-namespace Custos.XrmHelpers.Domain.Resolvers
+namespace spgsWebTools.XrmHelpers.Domain.Resolvers
 {
     public class LinkTypeResolver
     {

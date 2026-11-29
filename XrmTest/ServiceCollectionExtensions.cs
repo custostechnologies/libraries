@@ -1,9 +1,9 @@
 using Microsoft.Extensions.DependencyInjection;
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers.Domain.Dtos;
-using Custos.XrmHelpers.Serialisation;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Serialisation;
 
-namespace Custos.XrmHelpers
+namespace spgsWebTools.XrmHelpers
 {
     public static class ServiceCollectionExtensions
     {

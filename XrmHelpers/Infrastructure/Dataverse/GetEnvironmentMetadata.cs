@@ -1,8 +1,8 @@
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
-using Custos.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Constants;
 
-namespace Custos.Infrastructure.Dataverse
+namespace spgsWebTools.Infrastructure.Dataverse
 {
     public class GetEnvironmentMetadata {
         public static Guid Id(IPluginExecutionContext context)

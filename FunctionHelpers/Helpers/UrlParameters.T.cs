@@ -1,7 +1,7 @@
 using System.Runtime.CompilerServices;
-using Custos.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Constants;
 
-namespace Custos.FunctionHelpers.Utilities
+namespace spgsWebTools.FunctionHelpers.Utilities
 {
     public static class UrlParameters
     {

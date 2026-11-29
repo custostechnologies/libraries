@@ -1,17 +1,17 @@
 using System.Text.RegularExpressions;
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers.Domain.Dtos;
-using Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Queries;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Services;
-using Custos.XrmHelpers.Infrastructure.Services;
-using Custos.XrmHelpers.Shared.Validation;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Services;
+using spgsWebTools.XrmHelpers.Infrastructure.Services;
+using spgsWebTools.XrmHelpers.Shared.Validation;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class NotificationPipeline<TDto> : INotificationPipeline<TDto> where TDto : IDto, new()
     {
@@ -113,7 +113,7 @@ namespace Custos.XrmHelpers.Domain.Contracts
             var newIds = new List<Guid>();
             var digests = _digestQueryEngine.GetDigests(
                 $"Notification Digest for {targetEntity}",
-                "Custos Overview",
+                "spgsWebTools Overview",
                 targetEntity,
                 columns
             );

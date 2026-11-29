@@ -3,7 +3,7 @@ using Microsoft.Xrm.Sdk;
 using System.Linq;
 using System.Security.Cryptography;
 
-namespace Custos.XrmHelpers.Shared.Hashing
+namespace spgsWebTools.XrmHelpers.Shared.Hashing
 {
     public class ImageHashService
     {

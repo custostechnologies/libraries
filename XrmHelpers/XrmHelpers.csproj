@@ -4,11 +4,11 @@
     <LangVersion>latest</LangVersion>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <RootNamespace>Custos</RootNamespace>
-    <packageId>Custos.XrmHelpers</packageId>
+    <RootNamespace>spgsWebTools</RootNamespace>
+    <packageId>spgsWebTools.XrmHelpers</packageId>
     <Version>1.0.6</Version>
     <Authors>Matthew Thomas</Authors>
-    <Company>Custos Technologies</Company>
+    <Company>spgsWebTools Technologies</Company>
     <Description>Custom helpers to interact with the Xrm SDK.</Description>
     <PackageTags>utility;helper'tools</PackageTags>
     <SignAssembly>true</SignAssembly>

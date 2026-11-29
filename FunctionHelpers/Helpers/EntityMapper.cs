@@ -1,7 +1,7 @@
 using System.Text.Json;
 using Microsoft.Xrm.Sdk;
 
-namespace Custos.FunctionHelpers.Extensions
+namespace spgsWebTools.FunctionHelpers.Extensions
 {
     public static class EntityMapper
     {

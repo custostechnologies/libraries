@@ -1,9 +1,9 @@
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers.Domain.Dtos;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class SyncPipeline<TDto> : ISyncPipeline<TDto> where TDto : IDto, new()
     {

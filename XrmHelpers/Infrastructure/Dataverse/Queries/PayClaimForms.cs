@@ -1,12 +1,12 @@
 using Microsoft.Extensions.Options;
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Schemas;
-using Enums = Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Factories;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Schemas;
+using Enums = spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Queries
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries
 {
     public class PayClaimForms
     {

@@ -1,6 +1,6 @@
 /*
 using Microsoft.Xrm.Sdk;
-namespace Custos.XrmHelpers.Domain.Resolvers
+namespace spgsWebTools.XrmHelpers.Domain.Resolvers
 {
     public class BusinessUnitResovler
     {

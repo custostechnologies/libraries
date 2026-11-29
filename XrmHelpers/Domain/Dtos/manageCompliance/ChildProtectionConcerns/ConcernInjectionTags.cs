@@ -1,6 +1,6 @@
-using Custos.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
 
-namespace Custos.XrmHelpers.Domain.Dtos
+namespace spgsWebTools.XrmHelpers.Domain.Dtos
 {
     public static class ConcernInjectionTags
     {

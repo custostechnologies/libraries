@@ -1,13 +1,13 @@
 using System.Text;
 using System.Net;
 using System.Reflection;
-using Custos.XrmHelpers.Domain.Attributes;
-using Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Services;
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers.Shared.Utilities;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Services;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Shared.Utilities;
 
-namespace Custos.XrmHelpers.Infrastructure.Services
+namespace spgsWebTools.XrmHelpers.Infrastructure.Services
 {
     public interface ISummaryField
     {

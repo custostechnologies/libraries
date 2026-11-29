@@ -1,7 +1,7 @@
-using Custos.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
 using Microsoft.PowerPlatform.Dataverse.Client;
 
-namespace Custos.FunctionHelpers.Types
+namespace spgsWebTools.FunctionHelpers.Types
 {
     public interface IDataverseService
     {

@@ -2,10 +2,10 @@ using Azure.Core;
 using Microsoft.Extensions.Logging;
 using Azure.Security.KeyVault.Secrets;
 using Microsoft.Extensions.Configuration;
-using Custos.FunctionHelpers.Types;
+using spgsWebTools.FunctionHelpers.Types;
 using System.Diagnostics;
 
-namespace Custos.FunctionHelpers.Services
+namespace spgsWebTools.FunctionHelpers.Services
 {
     public class SecretService : ISecretService
     {

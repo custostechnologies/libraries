@@ -1,8 +1,8 @@
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.PluginTelemetry;
-using Custos.XrmHelpers.Infrastructure.Telemetry;
+using spgsWebTools.XrmHelpers.Infrastructure.Telemetry;
 
-namespace Custos.XrmHelpers
+namespace spgsWebTools.XrmHelpers
 {
     public sealed class DataverseLoggerFactory : IDataverseLoggerFactory
     {

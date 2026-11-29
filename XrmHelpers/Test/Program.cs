@@ -1,10 +1,10 @@
 using Microsoft.Extensions.DependencyInjection;
-using Custos.XrmHelpers;
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers.Domain.Dtos;
-using Custos.XrmHelpers.Serialisation;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Resolvers;
+using spgsWebTools.XrmHelpers;
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Serialisation;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Resolvers;
 using System.Security.Cryptography;
 
 var services = new ServiceCollection();

@@ -2,11 +2,11 @@ using Microsoft.Identity.Client;
 using Azure.Identity;
 using Azure.Core;
 using Microsoft.Extensions.Logging;
-using Custos.FunctionHelpers.Types;
-using Custos.XrmHelpers.Domain.Contracts;
+using spgsWebTools.FunctionHelpers.Types;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
 using System.Diagnostics;
 
-namespace Custos.FunctionHelpers.Services
+namespace spgsWebTools.FunctionHelpers.Services
 {
     public class DataverseTokenService : IDataverseTokenService
     {

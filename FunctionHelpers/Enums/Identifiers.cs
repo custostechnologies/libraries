@@ -1,4 +1,4 @@
-namespace Custos.FunctionHelpers.Enums
+namespace spgsWebTools.FunctionHelpers.Enums
 {
     public enum Identifiers
     {

@@ -1,6 +1,6 @@
 using Microsoft.Xrm.Sdk.PluginTelemetry;
 
-namespace Custos.XrmHelpers.Infrastructure.Telemetry
+namespace spgsWebTools.XrmHelpers.Infrastructure.Telemetry
 {
     public interface ITelemetryRepository
     {

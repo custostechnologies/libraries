@@ -1,9 +1,9 @@
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
-using Custos.XrmHelpers;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
 
-namespace Custos.NewUserSyncEvent.Queries
+namespace spgsWebTools.NewUserSyncEvent.Queries
 {
     public class CheckUserRoleQueryService
     {

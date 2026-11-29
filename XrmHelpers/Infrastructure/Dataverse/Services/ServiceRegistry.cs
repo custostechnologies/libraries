@@ -4,21 +4,21 @@ using Microsoft.Xrm.Sdk.PluginTelemetry;
 using System;
 using System.Runtime.CompilerServices;
 using System.ServiceModel;
-using Custos.XrmHelpers.Domain;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Domain;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
 using Microsoft.Extensions.DependencyInjection;
-using Custos.XrmHelpers;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Queries;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Services;
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers.Domain.Services;
-using Custos.XrmHelpers.Domain.Dtos;
-using Custos.XrmHelpers.Infrastructure.Telemetry;
-using Custos.XrmHelpers.Infrastructure.Graph;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Mappers;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Factories;
+using spgsWebTools.XrmHelpers;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Services;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Services;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Infrastructure.Telemetry;
+using spgsWebTools.XrmHelpers.Infrastructure.Graph;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Mappers;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories;
 
-namespace Custos.XrmHelpers.Infrastructure.Services
+namespace spgsWebTools.XrmHelpers.Infrastructure.Services
 {
     public static class ServiceRegistry
     {

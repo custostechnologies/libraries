@@ -1,11 +1,11 @@
 using System.Runtime.CompilerServices;
 using System.Text.Json;
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Constants;
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Queries;
-using Enums = Custos.XrmHelpers.Domain.Enums;
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Factories
+using spgsWebTools.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries;
+using Enums = spgsWebTools.XrmHelpers.Domain.Enums;
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories
 {
     public class CoreJobAssignmentFactory
     {

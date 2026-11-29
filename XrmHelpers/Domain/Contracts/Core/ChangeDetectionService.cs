@@ -1,10 +1,10 @@
 using System.Reflection;
-using Custos.XrmHelpers;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
-using Custos.XrmHelpers.Domain.Attributes;
-using Custos.XrmHelpers.Domain.Services;
+using spgsWebTools.XrmHelpers;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Domain.Services;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class ChangeDetectionService<TDto> : IChangeDetectionService<TDto> where TDto : IDto
     {

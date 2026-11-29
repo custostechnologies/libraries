@@ -1,4 +1,4 @@
-namespace Custos.XrmHelpers.Shared.Utilities
+namespace spgsWebTools.XrmHelpers.Shared.Utilities
 {
     public class SafeString
     {

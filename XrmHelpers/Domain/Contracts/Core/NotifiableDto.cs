@@ -1,5 +1,5 @@
-using Custos.XrmHelpers.Domain.Attributes;
-using Custos.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Domain.Enums;
 using System.Text;
 using System.Reflection;
 using System.Net;
@@ -7,9 +7,9 @@ using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
 using Microsoft.Crm.Sdk.Messages;
 using Microsoft.Xrm.Sdk.Organization;
-using Custos.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class NotifiableDto<TDto> : INotifiableDto
     {

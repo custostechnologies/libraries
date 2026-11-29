@@ -1,6 +1,6 @@
 using Microsoft.Xrm.Sdk;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public interface IReviewQuery
     {

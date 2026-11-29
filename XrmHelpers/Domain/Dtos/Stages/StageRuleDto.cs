@@ -1,4 +1,4 @@
-namespace Custos.XrmHelpers.Domain.Dtos
+namespace spgsWebTools.XrmHelpers.Domain.Dtos
 {
     public sealed class StageRuleDto {
     public string Condition { get; set; } = string.Empty;

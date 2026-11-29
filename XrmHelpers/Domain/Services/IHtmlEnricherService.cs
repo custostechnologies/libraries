@@ -1,7 +1,7 @@
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
 
-namespace Custos.XrmHelpers.Domain.Services
+namespace spgsWebTools.XrmHelpers.Domain.Services
 {
     public interface IHtmlEnricherService<TDto>
     {

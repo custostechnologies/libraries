@@ -1,7 +1,7 @@
 using System;
-using Custos.XrmHelpers.Constants;
+using spgsWebTools.XrmHelpers.Constants;
 
-namespace Custos.XrmHelpers.Domain.Attributes
+namespace spgsWebTools.XrmHelpers.Domain.Attributes
 {
     [AttributeUsage(AttributeTargets.Property, AllowMultiple = false)]
     public class LogicalNameAttribute: Attribute

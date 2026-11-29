@@ -1,6 +1,6 @@
-using Custos.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
 
-namespace Custos.XrmHelpers.Domain.Services
+namespace spgsWebTools.XrmHelpers.Domain.Services
 {
     public class HashResult
     {

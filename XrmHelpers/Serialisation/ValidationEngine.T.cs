@@ -1,7 +1,7 @@
 using System.Runtime.Versioning;
-using Custos.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
 
-namespace Custos.XrmHelpers.Serialisation
+namespace spgsWebTools.XrmHelpers.Serialisation
 {
     public class ValidationEngine<T> where T : IValidationMetadata
     {

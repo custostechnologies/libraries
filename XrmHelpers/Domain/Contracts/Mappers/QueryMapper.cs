@@ -1,15 +1,15 @@
 using System.Reflection;
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Domain.Contracts;
-using Custos.XrmHelpers;
-using Custos.XrmHelpers.Domain.Attributes;
-using Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Domain.Resolvers;
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers;
+using spgsWebTools.XrmHelpers.Domain.Attributes;
+using spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Domain.Resolvers;
 using Microsoft.Extensions.Options;
 using System.Text.Json;
-using Custos.XrmHelpers.Shared.Utilities;
+using spgsWebTools.XrmHelpers.Shared.Utilities;
 
-namespace Custos.XrmHelpers.Domain.Contracts
+namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class QueryMapper<TDto> : IQueryMapper<TDto> where TDto : IQueryDto, new()
     {

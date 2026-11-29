@@ -1,10 +1,10 @@
 using Microsoft.Xrm.Sdk;
-using Custos.XrmHelpers.Constants;
-using Enums = Custos.XrmHelpers.Domain.Enums;
-using Custos.XrmHelpers.Infrastructure.Dataverse.Queries;
+using spgsWebTools.XrmHelpers.Constants;
+using Enums = spgsWebTools.XrmHelpers.Domain.Enums;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries;
 using System.Text.Json;
 
-namespace Custos.XrmHelpers.Infrastructure.Dataverse.Factories
+namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories
 {
     public class OperationalHierarchyMapFactory
     {
