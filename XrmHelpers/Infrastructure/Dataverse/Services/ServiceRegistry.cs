@@ -1,22 +1,15 @@
-using Microsoft.Xrm.Sdk;
-using Microsoft.Xrm.Sdk.Extensions;
-using Microsoft.Xrm.Sdk.PluginTelemetry;
-using System;
-using System.Runtime.CompilerServices;
-using System.ServiceModel;
-using spgsWebTools.XrmHelpers.Domain;
-using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
 using Microsoft.Extensions.DependencyInjection;
-using spgsWebTools.XrmHelpers;
+
+using spgsWebTools.XrmHelpers.Domain.Contracts;
+using spgsWebTools.XrmHelpers.Domain.Dtos;
+using spgsWebTools.XrmHelpers.Domain.Services;
+using spgsWebTools.XrmHelpers.Infrastructure.Telemetry;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories;
+using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Mappers;
 using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries;
 using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Services;
-using spgsWebTools.XrmHelpers.Domain.Contracts;
-using spgsWebTools.XrmHelpers.Domain.Services;
-using spgsWebTools.XrmHelpers.Domain.Dtos;
-using spgsWebTools.XrmHelpers.Infrastructure.Telemetry;
 using spgsWebTools.XrmHelpers.Infrastructure.Graph;
-using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Mappers;
-using spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories;
 
 namespace spgsWebTools.XrmHelpers.Infrastructure.Services
 {
@@ -65,6 +58,8 @@ namespace spgsWebTools.XrmHelpers.Infrastructure.Services
                 services.AddScoped<Risks>();
                 services.AddScoped<Hazards>();
                 services.AddScoped<Tasks>();
+                services.AddScoped<SynStudents>();
+                services.AddScoped<SynStaffMembers>();
 
                 // add notification service registrations
                 services.AddScoped(typeof(INotificationMapper<>), typeof(NotificationMapper<>));
@@ -87,12 +82,12 @@ namespace spgsWebTools.XrmHelpers.Infrastructure.Services
                 services.AddScoped(typeof(IChangeDetectionService<>), typeof(ChangeDetectionService<>));
                 services.AddScoped(typeof(ISyncPipeline<>), typeof(SyncPipeline<>));
 
-                // workers comp claim factory
+                // add factories
+                services.AddScoped<SyncEventFactory>();
+                services.AddScoped<Dataverse.Factories.TaskFactory>();
                 services.AddScoped<WorkersCompFactory>();
                 services.AddScoped<IActivityLinkService, ActivityLinkService>();
-
-                // task factory
-                services.AddScoped<Dataverse.Factories.TaskFactory>();
+                services.AddScoped<CoreJobAssignmentFactory>();
 
                 // add mappers
                 services.AddTransient<SynJobPositionMapper>();

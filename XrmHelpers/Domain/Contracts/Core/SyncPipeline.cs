@@ -1,26 +1,20 @@
 using Microsoft.Xrm.Sdk;
-using spgsWebTools.XrmHelpers.Domain.Contracts;
-using spgsWebTools.XrmHelpers.Domain.Dtos;
-using spgsWebTools.XrmHelpers.Infrastructure.Dataverse;
 
 namespace spgsWebTools.XrmHelpers.Domain.Contracts
 {
     public class SyncPipeline<TDto> : ISyncPipeline<TDto> where TDto : IDto, new()
     {
-        private readonly IDataverseContext _context;
         private readonly IDataverseLogger _logger;
         private readonly IDataverseMapper<TDto> _mapper;
         private readonly ILookupEnricher<TDto> _enricher;
         private readonly IChangeDetectionService<TDto> _changeDetector;
         public SyncPipeline(
             IDataverseLoggerFactory loggerFactory,
-            IDataverseContext context,
             IDataverseMapper<TDto> mapper,
             ILookupEnricher<TDto> enricher,
             IChangeDetectionService<TDto> changeDetector
         )
         {
-            _context = context;
             _mapper = mapper;
             _enricher = enricher;
             _changeDetector = changeDetector;

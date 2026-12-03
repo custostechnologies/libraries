@@ -7,24 +7,18 @@ namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories
 {
     public class SyncEventFactory
     {
-        private readonly IDataverseContext _context;
         private readonly IDataverseLogger _logger;
-        private readonly string _correlationId;
-        public SyncEventFactory(
-            IDataverseContext context,
-            string correlationId
-        )
+        public SyncEventFactory(IDataverseLoggerFactory loggerFactory)
         {
-            _context = context;
-            _correlationId = correlationId;
-
-            _logger = _context.GetLogger<SyncEventFactory>();
+            _logger = loggerFactory.Create<SyncEventFactory>();
         }
         public Entity Build(
             string synMirrorId,
             string targetEntityLogicalName,
             string sourceEntityLogicalName,
-            string syncEntityLogicalName
+            string syncEntityLogicalName,
+            IOrganizationService userService,
+            string correlationId
         )
         {
             try
@@ -37,15 +31,9 @@ namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories
                 syncEvent["statecode"] = new OptionSetValue((int)Status.Active);
                 syncEvent["statuscode"] = new OptionSetValue((int)SyncEventStatusReason.Pending);
                 syncEvent["pgrowth_sourcerecordid"] = synMirrorId;
-                syncEvent["pgrowth_correlationid"] = _correlationId;
-                //syncEvent["pgrowth_exitearly"] = exitEarly;
-                /*syncEvent["pgrowth_updatedattributes"] = string.Join(
-                    ",",
-                    attributes.Keys.Select(key => key)
-                );*/
-                //syncEvent["pgrowth_syncallattributes"] = syncAll;
+                syncEvent["pgrowth_correlationid"] = correlationId;
 
-                var result = _context.Runtime.UserService.Create(syncEvent);
+                var result = userService.Create(syncEvent);
 
                 syncEvent[$"{syncEntityLogicalName}id"] = result;
 
@@ -57,7 +45,11 @@ namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories
                 throw;
             }
         }
-        public void MarkError(Entity syncEvent, string errorMessage)
+        public void MarkError(
+            Entity syncEvent, 
+            string errorMessage,
+            IOrganizationService userService
+        )
         {
             try
             {
@@ -68,7 +60,7 @@ namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories
 
                 _logger.WriteLog("Updating syncEvent");
 
-                _context.Runtime.UserService.Update(syncEvent);
+                userService.Update(syncEvent);
 
                 _logger.WriteLog("syncEvent updated from MarkError");
             }
@@ -82,7 +74,10 @@ namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories
                 throw;
             }
         }
-        public void MarkComplete(Entity syncEvent)
+        public void MarkComplete(
+            Entity syncEvent,
+            IOrganizationService userService
+        )
         {
             try
             {
@@ -93,7 +88,7 @@ namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories
 
                 _logger.WriteLog("Updating syncEvent from SyncEventFactory.MarkComplete()");
 
-                _context.Runtime.UserService.Update(syncEvent);
+                userService.Update(syncEvent);
 
                 _logger.WriteLog("_syncEvent updated from MarkComplete");
             }

@@ -1,5 +1,3 @@
-using System.Runtime.CompilerServices;
-using System.Text.Json;
 using Microsoft.Xrm.Sdk;
 using spgsWebTools.XrmHelpers.Constants;
 using spgsWebTools.XrmHelpers.Domain.Contracts;
@@ -9,21 +7,18 @@ namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Factories
 {
     public class CoreJobAssignmentFactory
     {
-        private readonly IDataverseContext _context;
         private readonly IDataverseLogger _logger;
         private readonly CoreJobAssignments _coreJobAssignmentQuery;
         private readonly CoreJobPositions _coreJobPositionQuery;
         private readonly CoreStaffMembers _coreStaffMemberQuery;
         private bool _create = false;
         public CoreJobAssignmentFactory(
-            IDataverseContext context, 
             IDataverseLoggerFactory loggerFactory,
             CoreJobAssignments coreJobAssignmentQuery,
             CoreJobPositions coreJobPositionQuery,
             CoreStaffMembers coreStaffMemberQuery
         )
         {
-            _context = context;
             _logger = loggerFactory.Create<CoreJobAssignmentFactory>();
             _coreJobAssignmentQuery = coreJobAssignmentQuery;
             _coreJobPositionQuery = coreJobPositionQuery;

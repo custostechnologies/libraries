@@ -2,6 +2,8 @@ using System;
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
 
+using spgsWebTools.XrmHelpers.Constants;
+
 namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries
 {
     /// <summary>
@@ -75,6 +77,46 @@ namespace spgsWebTools.XrmHelpers.Infrastructure.Dataverse.Queries
                 {
                     _logger.WriteLog("InnerException in SynQueryService.RetrieveAllMetadata: {0}", ex.InnerException.ToString());
                 }
+                throw;
+            }
+        }
+        public EntityCollection? GetEntityCollection(ColumnSet colSet)
+        {
+            try
+            {
+                _logger.WriteLog("Entered SynQueryService.RetrieveAllMetadata");
+                _logger.WriteLog("Constructing QueryExpression");
+
+                QueryExpression query = new QueryExpression(ENTITY_LOGICAL_NAME)
+                { 
+                    TopCount = 5,
+                    ColumnSet = colSet,
+                    Criteria = {
+                        Conditions = {
+                            new ConditionExpression(
+                                SynStaffMemberFields.ActiveFlag,
+                                ConditionOperator.Equal,
+                                true
+                            )
+                        }
+                    }
+                };
+
+                var results = _context.Runtime.UserService.RetrieveMultiple(query);
+
+                if (results.Entities.Count > 0)
+                {
+                    return results;
+                }
+                else
+                {
+                    _logger.WriteLog("No entities found - returning NULL.");
+                    return null;
+                }
+            }
+            catch (Exception ex)
+            {
+                _logger.WriteLog("Exception in SynQueryService.RetrieveAllMetadata: {0}", ex);
                 throw;
             }
         }
